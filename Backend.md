@@ -1,8 +1,10 @@
-# Crear cuestionarios con 3 tipos de preguntas (opción múltiple, true/false o respuesta corta)
+***
+Para el desarrollo de la aplicación se hizo uso de
+
+* **WebSockets** 
 
 ***
-Para el desarrollo de la aplicación se hizo uso de 
-* **WebSockets** es una tecnología avanzada que hace posible abrir una sesión de comunicación interactiva entre el navegador del usuario y un servidor. Con esta  API, puede enviar mensajes a un servidor y  recibir  respuestas controladas por eventos sin tener que consultar al servidor para una respuesta.
+Es una tecnología avanzada que hace posible abrir una sesión de comunicación interactiva entre el navegador del usuario y un servidor. Con esta  API, puede enviar mensajes a un servidor y  recibir  respuestas controladas por eventos sin tener que consultar al servidor para una respuesta.
 **Interfaces**
 * **WebSocket:**  El interfaz principal para conectar a un servidor Websocket y así enviar y recibir datos a través de la conexión.
 * **CloseEvent:** El evento enviado por el objeto WebSocket cuando se cierra la conexión.
