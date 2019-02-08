@@ -1,4 +1,4 @@
-**# Vue.js**
+# **Vue.js**
 ***
 Es un framework progresivo, eso quiere decir que podemos usarlo para algo básico, igual que antes se usaba jQuery para cosas sencillas, o para algo más complejo como el desarrollo de una SPA, o para Server-Rendering. Siempre con un rendimiento y experiencia de desarrollo muy buena.
 * **Methods y Data**
